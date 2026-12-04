@@ -35,7 +35,8 @@ I did not reach my goal. I tuned the code on these clips, so this is not a clean
 - The camera was not fixed, so I find the keyboard again in every frame.
 - I track the fingertip instead of watching the keys change.
 - I only handle white keys, one finger, one note at a time.
-
+- I added MediaPipe Hand Landmarker, a pretrained computer vision model that detects hand landmarks and locates my index fingertip. This makes fingertip detection less dependent on color detection alone and helps KeyFrame identify which piano key is being pressed.
+  
 ## Next steps
 Use a hand tracking model like MediaPipe, measure the key size automatically, and test on brand new clips.
 
